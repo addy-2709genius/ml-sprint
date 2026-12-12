@@ -15,4 +15,4 @@
 | 7 | 25–31 Jan | GRPO and RLVR | | |
 | 8 | 1–7 Feb | Evals and my own benchmark | | |
 
-Daily log: [LOG.md](LOG.md) · Paper notes: [paper-notes](https://github.com/addy-2709genius/paper-notes)
+Daily log: [LOG.md](LOG.md) · Paper notes: [paper-notes](paper-notes)
